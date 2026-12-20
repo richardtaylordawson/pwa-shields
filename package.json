@@ -38,6 +38,10 @@
   },
   "resolutions": {
     "@babel/core": "^7.29.7",
+    "@graphql-tools/utils@npm:^8.8.0": "npm:13.2.3",
+    "@graphql-tools/utils@npm:^9.0.0": "npm:13.2.3",
+    "@graphql-tools/utils@npm:^9.1.1": "npm:13.2.3",
+    "@graphql-tools/utils@npm:^9.2.1": "npm:13.2.3",
     "@types/react": "^18.3.31",
     "ansi-regex": "4.1.1",
     "body-parser": "^1.20.9",
